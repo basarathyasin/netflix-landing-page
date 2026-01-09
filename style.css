@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* ? Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #e50914;
+    --dark-color: #141414;
+    --light-color: #f4f4f4;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+    background-color: black;
+    color: #999;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    height: 100vh;
+    background: url(https://images.frandroid.com/wp-content/uploads/2022/10/netflix-octobre-contenus-2022.jpg);
+    background-size: cover;
+    position: relative;
+    /* border: 1px solid rgb(175, 169, 169); */
+    align-items: center;
+    
+}
+
+.hero::after{
+    background-color: rgba(0, 0, 0, 0.602);
+    width:100%;
+    height: 100%;
+    position: absolute;
+    top:0;
+    left: 0;
+    content: "";
+    z-index: 1;
+}
+
+.header{
+    height: 90px;
+    z-index: 100;
+    position: relative;
+}
+
+.header img {
+    width:185px;
+    display: flex;
+    padding-top: 5px;
+    
+    
+}
+
+.btn{
+    display: flex;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    padding: 10px 20px;
+    text-align: center;
+    border: none;
+    position: relative;
+    width: 50%;
+    cursor: pointer;
+}
+
+.btn-rounded{
+   
+    left:48vw;
+    bottom: 34vh;
+    justify-content: center;
+    border-radius: 3px;
+    box-shadow: 0 1px 0 0 black;
+
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    /* border: 1px solid white; */
+    margin-top: 250px;
+    width: 50% ;
+    height: 250px;
+    color: var(--light-color);
+}
+
+.hero-content > h1{
+    color: var(--light-color);
+    font-size: 64px;
+    font-weight: 700;
+    
+}
+
+.hero-content > p{
+    display: flex;
+    margin: 10px 0 10px 0;
+    padding: 20px;
+    text-transform:uppercase;
+    font-size: 25px;
+
+    /* border: 1px solid rgb(255, 255, 255); */
+
+}
+
+.btn-xl{
+    display: flex;
+    /* border: 1px solid rgb(255, 255, 255); */
+    text-align: center;
+    justify-content: center;
+    width: 45%;
+    font-size: 25px;
+    padding: 20px;
+    border-radius:2px;
+
+}
+
+i{
+    display: flex;
+    justify-self: center;
+    align-self:center;
+}
+
+.footer{
+    /* border: 1px solid white; */
+    padding: 20px;
+    
+}
+
+.footer > p{
+    color:  rgba(255, 255, 255, 0.616);;
+    /* border: 1px solid white; */
+    padding: 5px 20px;
+
+}
+
+.footer-cols{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-cols > ul{
+    list-style: none;
+    /* border: 1px solid white; */
+    padding: 20px;
+    margin-top: 15px;
+    
+}
+
+
+a {
+    color: rgba(255, 255, 255, 0.616);
+    text-decoration: none;
+    /* border: 1px solid white; */
+    display: flex;
+    gap: 100px;
+    cursor: pointer;
+    padding: 10px;
+    padding-left: 0;
+    
+    
+}
+
+a:hover{
+     color: var(--light-color);
+}
